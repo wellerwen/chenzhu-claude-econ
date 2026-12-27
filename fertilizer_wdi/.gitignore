@@ -1,0 +1,4 @@
+/rawdata/
+__pycache__/
+/data/intermediate/
+/*.log

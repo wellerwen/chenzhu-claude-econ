@@ -1,0 +1,1 @@
+使用api，从世界银行[https://data.worldbank.org/indicator/AG.CON.FERT.ZS](https://data.worldbank.org/indicator/AG.CON.FERT.ZS)下载欧美发达国家、日本、中国、印度、巴西这些国家的化肥使用使用，数据年限为1980-2025年。下载数据代码写入脚本文件夹；原始数据另存一个rawdata文件夹；原始数据整理成面板数据，格式为CSV。报告各个国家年份缺失值。最后分别用py和stata作折线图，能否区分国家之间的差别。最后列出中国2024年该指标的数值，供我核对。
